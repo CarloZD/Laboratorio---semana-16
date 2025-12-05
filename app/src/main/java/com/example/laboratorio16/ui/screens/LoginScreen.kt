@@ -10,6 +10,10 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.laboratorio16.ui.viewmodel.AuthState
 import com.example.laboratorio16.ui.viewmodel.AuthViewModel
+import androidx.compose.foundation.Image
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.unit.dp
+import com.example.laboratorio16.R
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -51,6 +55,14 @@ fun LoginScreen(
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.Center
         ) {
+            Image(
+                painter = painterResource(id = R.drawable.logo),
+                contentDescription = "Logo ProductManager",
+                modifier = Modifier
+                    .size(120.dp)
+                    .padding(bottom = 16.dp)
+            )
+
             Text(
                 text = "ProductManager",
                 style = MaterialTheme.typography.headlineMedium,
